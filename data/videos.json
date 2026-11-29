@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-11-29T19:37:15.338434+00:00",
+  "updatedAt": "2026-11-29T20:07:15.748354+00:00",
   "fullRefreshedAt": "2026-11-29T01:07:13.931115+00:00",
   "items": [
-    {
-      "id": "ntV-ZUdpuKU",
-      "title": "【ASMR/黒3dio】たくさん好きを伝えるよ…っ♡オイルマッサージで身も心もリラックス🎶オイル/囁き/睡眠導入【はすてぃあ】",
-      "publishedAt": "2026-11-29T15:08:04Z",
-      "scheduledStartTime": "2026-11-29T14:59:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/ntV-ZUdpuKU/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/ntV-ZUdpuKU/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=ntV-ZUdpuKU",
-      "actualStartTime": "2026-11-29T15:08:04Z",
-      "isShort": false
-    },
     {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！～11/30までに購入＆レビューでアクスタが当たるキャンペーン実施中！",
@@ -37,6 +24,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "ntV-ZUdpuKU",
+      "title": "【ASMR/黒3dio】たくさん好きを伝えるよ…っ♡オイルマッサージで身も心もリラックス🎶オイル/囁き/睡眠導入【はすてぃあ】",
+      "publishedAt": "2026-11-29T15:08:04Z",
+      "scheduledStartTime": "2026-11-29T14:59:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/ntV-ZUdpuKU/mqdefault.jpg?v=6b0c3a20",
+      "thumbnailHigh": "https://i.ytimg.com/vi/ntV-ZUdpuKU/hqdefault.jpg?v=6b0c3a20",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=ntV-ZUdpuKU",
+      "actualStartTime": "2026-11-29T15:08:04Z",
       "isShort": false
     },
     {
