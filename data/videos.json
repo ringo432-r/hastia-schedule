@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-11-30T11:07:15.716164+00:00",
+  "updatedAt": "2026-11-30T11:37:21.061361+00:00",
   "fullRefreshedAt": "2026-11-29T21:07:14.102871+00:00",
   "items": [
-    {
-      "id": "4_ts9rt6d7o",
-      "title": "【耐久歌枠】8000人耐久…‼たくさん歌って癒しますっ♡【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-11-30T11:30:00Z",
-      "scheduledStartTime": "2026-11-30T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/4_ts9rt6d7o/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/4_ts9rt6d7o/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
-      "url": "https://www.youtube.com/watch?v=4_ts9rt6d7o",
-      "isShort": false
-    },
     {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！～11/30までに購入＆レビューでアクスタが当たるキャンペーン実施中！",
@@ -37,6 +25,19 @@
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
       "isShort": false
+    },
+    {
+      "id": "4_ts9rt6d7o",
+      "title": "【耐久歌枠】8000人耐久…‼たくさん歌って癒しますっ♡【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-11-30T11:33:38Z",
+      "scheduledStartTime": "2026-11-30T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/4_ts9rt6d7o/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/4_ts9rt6d7o/hqdefault.jpg",
+      "liveBroadcastContent": "live",
+      "category": "live",
+      "url": "https://www.youtube.com/watch?v=4_ts9rt6d7o",
+      "isShort": false,
+      "actualStartTime": "2026-11-30T11:33:38Z"
     },
     {
       "id": "ntV-ZUdpuKU",
