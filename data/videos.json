@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:07:16.089199+00:00",
+  "updatedAt": "2026-12-01T19:37:19.845113+00:00",
   "fullRefreshedAt": "2026-12-01T13:07:15.599920+00:00",
   "items": [
     {
@@ -15,18 +15,6 @@
       "isShort": false
     },
     {
-      "id": "u23sPngSFmw",
-      "title": "Weekly Schedule",
-      "publishedAt": "2027-06-16T17:50:00Z",
-      "scheduledStartTime": "2027-06-16T17:50:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/u23sPngSFmw/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/u23sPngSFmw/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
-      "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
-      "isShort": false
-    },
-    {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！～11/30までに購入＆レビューでアクスタが当たるキャンペーン実施中！",
       "publishedAt": "2027-02-27T05:20:00Z",
@@ -36,6 +24,18 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=-P4gZh9_ZPI",
+      "isShort": false
+    },
+    {
+      "id": "u23sPngSFmw",
+      "title": "Weekly Schedule",
+      "publishedAt": "2027-06-16T17:50:00Z",
+      "scheduledStartTime": "2027-06-16T17:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/u23sPngSFmw/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/u23sPngSFmw/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
       "isShort": false
     },
     {
