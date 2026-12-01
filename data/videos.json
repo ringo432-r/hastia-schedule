@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:37:16.839724+00:00",
+  "updatedAt": "2026-12-01T10:07:15.704315+00:00",
   "fullRefreshedAt": "2026-11-30T17:07:15.061827+00:00",
   "items": [
     {
@@ -37,6 +37,19 @@
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
       "isShort": false
+    },
+    {
+      "id": "oeTEpZfzOwM",
+      "title": "麺処はすてぃあ！オープンです！　【Japanese Ramen Simulator】　#shorts  #vtuber",
+      "publishedAt": "2026-12-01T10:00:02Z",
+      "scheduledStartTime": "",
+      "thumbnail": "https://i.ytimg.com/vi/oeTEpZfzOwM/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/oeTEpZfzOwM/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=oeTEpZfzOwM",
+      "actualStartTime": "",
+      "isShort": true
     },
     {
       "id": "4_ts9rt6d7o",
