@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-01T11:37:19.588044+00:00",
+  "updatedAt": "2026-12-01T12:07:15.434347+00:00",
   "fullRefreshedAt": "2026-11-30T17:07:15.061827+00:00",
   "items": [
     {
       "id": "gcssS2p5eWU",
       "title": "【ドラゴンボールZ KAKAROT】ドラゴンボールZ カカロット 波乱の天下一武道会　※ネタバレ注意 ＃１１【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-01T11:30:00Z",
+      "publishedAt": "2026-12-01T12:05:21Z",
       "scheduledStartTime": "2026-12-01T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/gcssS2p5eWU/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/gcssS2p5eWU/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=gcssS2p5eWU",
+      "actualStartTime": "2026-12-01T12:05:21Z",
       "isShort": false
     },
     {
