@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-02T11:07:14.830425+00:00",
+  "updatedAt": "2026-12-02T11:37:14.423157+00:00",
   "fullRefreshedAt": "2026-12-02T09:07:16.162189+00:00",
   "items": [
     {
       "id": "4O2_reTMu4c",
       "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット そして10年後　※ネタバレ注意 ＃１2【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-02T11:30:00Z",
+      "publishedAt": "2026-12-02T11:31:39Z",
       "scheduledStartTime": "2026-12-02T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/4O2_reTMu4c/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/4O2_reTMu4c/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=4O2_reTMu4c",
+      "actualStartTime": "2026-12-02T11:31:39Z",
       "isShort": false
     },
     {
