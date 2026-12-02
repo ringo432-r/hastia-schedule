@@ -168,6 +168,7 @@ body {
 .sidebar-btn.fanbox { color: #f08c6a; }
 .sidebar-btn.gipt   { color: #66ccaa; }
 .sidebar-btn.booth  { color: #e67acc; }
+.sidebar-btn.dlsite { color: #5aa0e6; }
 
 /* 各サービスの公式アイコン画像 */
 .link-icon {
@@ -333,6 +334,7 @@ body {
 .drawer-btn.fanbox { color: #f08c6a; }
 .drawer-btn.gipt   { color: #66ccaa; }
 .drawer-btn.booth  { color: #e67acc; }
+.drawer-btn.dlsite { color: #5aa0e6; }
 
 /* ===== メインエリア ===== */
 .main-wrapper {
