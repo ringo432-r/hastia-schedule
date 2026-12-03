@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-12-03T01:07:15.273938+00:00",
+  "updatedAt": "2026-12-03T01:37:15.029208+00:00",
   "fullRefreshedAt": "2026-12-02T09:07:16.162189+00:00",
   "items": [
-    {
-      "id": "Q4yR1bUMknI",
-      "title": "【 同時視聴 】ドラゴンボールZ『神と神』と『復活の「F」』を見ていくっ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-03T12:30:00Z",
-      "scheduledStartTime": "2026-12-03T12:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q4yR1bUMknI/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/Q4yR1bUMknI/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
-      "url": "https://www.youtube.com/watch?v=Q4yR1bUMknI",
-      "isShort": false
-    },
     {
       "id": "4O2_reTMu4c",
       "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット そして10年後　※ネタバレ注意 ＃１2【 はすてぃあ / 新人Vtuber 】",
@@ -25,6 +13,18 @@
       "category": "archive",
       "url": "https://www.youtube.com/watch?v=4O2_reTMu4c",
       "actualStartTime": "2026-12-02T11:31:39Z",
+      "isShort": false
+    },
+    {
+      "id": "Q4yR1bUMknI",
+      "title": "【 同時視聴 】ドラゴンボールZ『神と神』と『復活の「F」』を見ていくっ【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-03T12:30:00Z",
+      "scheduledStartTime": "2026-12-03T12:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q4yR1bUMknI/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/Q4yR1bUMknI/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=Q4yR1bUMknI",
       "isShort": false
     },
     {
