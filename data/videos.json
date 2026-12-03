@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:07:24.275512+00:00",
+  "updatedAt": "2026-12-03T14:37:20.313486+00:00",
   "fullRefreshedAt": "2026-12-03T05:37:19.639689+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=ADecb-P90NY",
-      "isShort": false
-    },
-    {
-      "id": "Q4yR1bUMknI",
-      "title": "【 同時視聴 】ドラゴンボールZ『神と神』と『復活の「F」』を見ていくっ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-03T11:38:58Z",
-      "scheduledStartTime": "2026-12-03T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q4yR1bUMknI/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/Q4yR1bUMknI/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
-      "url": "https://www.youtube.com/watch?v=Q4yR1bUMknI",
-      "actualStartTime": "2026-12-03T11:38:58Z",
       "isShort": false
     },
     {
@@ -49,6 +36,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "Q4yR1bUMknI",
+      "title": "【 同時視聴 】ドラゴンボールZ『神と神』と『復活の「F」』を見ていくっ【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-03T11:38:58Z",
+      "scheduledStartTime": "2026-12-03T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q4yR1bUMknI/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/Q4yR1bUMknI/hqdefault.jpg",
+      "liveBroadcastContent": "live",
+      "category": "live",
+      "url": "https://www.youtube.com/watch?v=Q4yR1bUMknI",
+      "actualStartTime": "2026-12-03T11:38:58Z",
       "isShort": false
     },
     {
