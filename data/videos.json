@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T22:07:16.103100+00:00",
-  "fullRefreshedAt": "2026-12-04T02:07:16.409731+00:00",
+  "updatedAt": "2026-12-04T22:37:13.727379+00:00",
+  "fullRefreshedAt": "2026-12-04T22:37:13.381598+00:00",
   "items": [
     {
       "id": "tDyWvehgaic",
@@ -1284,19 +1284,6 @@
       "url": "https://www.youtube.com/watch?v=jajJm7WrG3w",
       "actualStartTime": "",
       "isShort": true
-    },
-    {
-      "id": "ADecb-P90NY",
-      "title": "【お披露目あり！】とってもかわいい神様とすこしお話していきませんか？【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-04T11:35:10Z",
-      "scheduledStartTime": "2026-12-04T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/ADecb-P90NY/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/ADecb-P90NY/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=ADecb-P90NY",
-      "actualStartTime": "2026-12-04T11:35:10Z",
-      "isShort": false
     }
   ]
 }
