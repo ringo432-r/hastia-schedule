@@ -1,17 +1,30 @@
 {
-  "updatedAt": "2026-12-04T11:07:15.097322+00:00",
+  "updatedAt": "2026-12-04T11:37:15.454815+00:00",
   "fullRefreshedAt": "2026-12-04T02:07:16.409731+00:00",
   "items": [
     {
+      "id": "NdNTHGXNiL8",
+      "title": "【 Potato Please 】6万個耐久⁉わたくしが一番のポテト職人です【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-05T03:00:00Z",
+      "scheduledStartTime": "2026-12-05T03:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/NdNTHGXNiL8/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/NdNTHGXNiL8/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=NdNTHGXNiL8",
+      "isShort": false
+    },
+    {
       "id": "ADecb-P90NY",
       "title": "【お披露目あり！】とってもかわいい神様とすこしお話していきませんか？【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-04T11:30:00Z",
+      "publishedAt": "2026-12-04T11:35:10Z",
       "scheduledStartTime": "2026-12-04T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/ADecb-P90NY/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/ADecb-P90NY/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=ADecb-P90NY",
+      "actualStartTime": "2026-12-04T11:35:10Z",
       "isShort": false
     },
     {
