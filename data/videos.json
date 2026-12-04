@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:37:15.454815+00:00",
+  "updatedAt": "2026-12-04T12:07:16.227449+00:00",
   "fullRefreshedAt": "2026-12-04T02:07:16.409731+00:00",
   "items": [
     {
@@ -21,8 +21,8 @@
       "scheduledStartTime": "2026-12-04T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/ADecb-P90NY/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/ADecb-P90NY/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=ADecb-P90NY",
       "actualStartTime": "2026-12-04T11:35:10Z",
       "isShort": false
@@ -49,6 +49,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "EJSyZvnPPrE",
+      "title": "【お披露目あり！】とってもかわいい神様とすこしお話していきませんか？【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-04T11:42:51Z",
+      "scheduledStartTime": "2026-12-04T11:40:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/EJSyZvnPPrE/mqdefault.jpg?v=6b12a6c8",
+      "thumbnailHigh": "https://i.ytimg.com/vi/EJSyZvnPPrE/hqdefault.jpg?v=6b12a6c8",
+      "liveBroadcastContent": "live",
+      "category": "live",
+      "url": "https://www.youtube.com/watch?v=EJSyZvnPPrE",
+      "actualStartTime": "2026-12-04T11:42:51Z",
       "isShort": false
     },
     {
