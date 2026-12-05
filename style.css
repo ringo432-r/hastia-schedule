@@ -852,6 +852,14 @@ body {
   flex-wrap: wrap;
 }
 
+/* 区分のバッジは日時の下の行に置く（2つあるときは横に並べる）*/
+.archive-item-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 3px;
+}
+
 .archive-item-title {
   font-size: 0.85rem;
   font-weight: 500;

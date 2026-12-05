@@ -75,7 +75,17 @@ const CATEGORIES = [
   },
 ];
 
+// 題名に pattern が当たったら、自動判定より先にその区分（key）にする。
+// ゲーム名に「耐久」などが入っていて、記念など別の区分になってしまうときに足す
+const TITLE_CATEGORY_OVERRIDES = [
+  { pattern: /Potato Please/i, key: 'game' },
+];
+
 function detectCategory(item) {
+  // 題名で区分を決め打ちしたいもの（自動判定より優先）
+  for (const o of TITLE_CATEGORY_OVERRIDES) {
+    if (o.pattern.test(item.title)) return o.key;
+  }
   for (const cat of CATEGORIES) {
     if (cat.match(item)) return cat.key;
   }
@@ -811,9 +821,9 @@ function renderArchive() {
             <div class="archive-item-date">
               ${date}
               ${liveBadge}
-              ${(item._cats || [item._cat]).map(k => `<span class="cat-badge cat-${k}">${escapeHtml(getCatLabel(k))}</span>`).join('')}
               ${membersBadge(item)}
             </div>
+            <div class="archive-item-cats">${(item._cats || [item._cat]).map(k => `<span class="cat-badge cat-${k}">${escapeHtml(getCatLabel(k))}</span>`).join('')}</div>
             <div class="archive-item-title" title="${escapeHtml(item.title)}">${escapeHtml(item.title)}</div>
           </div>
           <a class="archive-link" href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener">${linkLabel}<span class="visually-hidden">：${escapeHtml(item.title)}</span></a>
