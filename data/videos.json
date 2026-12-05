@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:37:15.285504+00:00",
+  "updatedAt": "2026-12-05T09:07:21.168255+00:00",
   "fullRefreshedAt": "2026-12-04T22:37:13.381598+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=tDyWvehgaic",
-      "isShort": false
-    },
-    {
-      "id": "NdNTHGXNiL8",
-      "title": "【 Potato Please 】6万個耐久⁉わたくしが一番のポテト職人です【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-05T03:04:25Z",
-      "scheduledStartTime": "2026-12-05T03:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/NdNTHGXNiL8/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/NdNTHGXNiL8/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=NdNTHGXNiL8",
-      "actualStartTime": "2026-12-05T03:04:25Z",
       "isShort": false
     },
     {
@@ -49,6 +36,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "NdNTHGXNiL8",
+      "title": "【 Potato Please 】6万個耐久⁉わたくしが一番のポテト職人です【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-05T03:04:25Z",
+      "scheduledStartTime": "2026-12-05T03:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/NdNTHGXNiL8/mqdefault.jpg?v=6b12cc03",
+      "thumbnailHigh": "https://i.ytimg.com/vi/NdNTHGXNiL8/hqdefault.jpg?v=6b12cc03",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=NdNTHGXNiL8",
+      "actualStartTime": "2026-12-05T03:04:25Z",
       "isShort": false
     },
     {
