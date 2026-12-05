@@ -82,6 +82,14 @@ function detectCategory(item) {
   return 'chat';
 }
 
+// 副の区分：歌枠のうち、記念（耐久・周年など）にも当たるものには「記念」も付ける（今は歌枠＋記念だけ）。
+// 週間・月間の色は主な区分（_cat）のまま。検索タブでは両方のバッジを出し、どちらの区分ボタンでも出る
+function extraCategories(item, primary) {
+  if (primary !== 'sing') return [];
+  const mem = CATEGORIES.find(c => c.key === 'memorial');
+  return mem && mem.match(item) ? ['memorial'] : [];
+}
+
 function getCatLabel(key) {
   const cat = CATEGORIES.find(c => c.key === key);
   return cat ? cat.label : 'その他';
@@ -353,6 +361,7 @@ function normalizeMembers(list, knownIds) {
     // category を書いたときはその区分にする（キー "chat" でも表示名 "雑談・その他" でもよい）。
     // 書いていない・合わないときはタイトルから判定する
     it._cat = categoryKeyOf(m.category) || detectCategory(it);
+    it._cats = [it._cat, ...extraCategories(it, it._cat)];
     return it;
   }).filter(Boolean);
 }
@@ -409,6 +418,7 @@ async function loadData() {
         // タイトルが欠けていても判定・表示で落ちないよう文字列にそろえる
         const it = { ...item, title: String(item.title || '') };
         it._cat = detectCategory(it);
+        it._cats = [it._cat, ...extraCategories(it, it._cat)];
         return it;
       });
 
@@ -738,7 +748,8 @@ function renderArchive() {
 
   // カテゴリ集計（CATEGORIES順を維持）
   const cats = {};
-  archiveItems.forEach(item => { cats[item._cat] = (cats[item._cat] || 0) + 1; });
+  // 2つの区分がある動画（歌枠＋記念）は、どちらの区分の件数にも数える（件数の合計は「すべて」と一致しない）
+  archiveItems.forEach(item => { (item._cats || [item._cat]).forEach(k => { cats[k] = (cats[k] || 0) + 1; }); });
 
   const filterEl = document.getElementById('archive-filter');
   let filterHtml = `<button class="filter-btn ${archiveFilter === 'all' ? 'active' : ''}" data-cat="all" aria-pressed="${archiveFilter === 'all'}">すべて ${archiveItems.length}</button>`;
@@ -758,7 +769,7 @@ function renderArchive() {
 
   let filtered = archiveItems;
   if (archiveFilter === MEMBERS_FILTER) filtered = filtered.filter(i => i._members);
-  else if (archiveFilter !== 'all') filtered = filtered.filter(i => i._cat === archiveFilter);
+  else if (archiveFilter !== 'all') filtered = filtered.filter(i => (i._cats || [i._cat]).includes(archiveFilter));
   if (archiveSearch) {
     const q = archiveSearch.toLowerCase();
     filtered = filtered.filter(i => i.title.toLowerCase().includes(q));
@@ -800,7 +811,7 @@ function renderArchive() {
             <div class="archive-item-date">
               ${date}
               ${liveBadge}
-              <span class="cat-badge cat-${item._cat}">${escapeHtml(getCatLabel(item._cat))}</span>
+              ${(item._cats || [item._cat]).map(k => `<span class="cat-badge cat-${k}">${escapeHtml(getCatLabel(k))}</span>`).join('')}
               ${membersBadge(item)}
             </div>
             <div class="archive-item-title" title="${escapeHtml(item.title)}">${escapeHtml(item.title)}</div>
