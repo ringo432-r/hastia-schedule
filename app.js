@@ -44,7 +44,7 @@ const CATEGORIES = [
   {
     key: 'memorial',
     label: '記念',
-    match: (item) => /記念|anniversary|バースデー|誕生日|周年|初配信/i.test(item.title),
+    match: (item) => /記念|anniversary|バースデー|誕生日|周年|初配信|耐久/i.test(item.title),
   },
   {
     key: 'collab',
