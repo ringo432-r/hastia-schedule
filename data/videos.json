@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-06T16:07:15.734963+00:00",
+  "updatedAt": "2026-12-06T16:37:15.557084+00:00",
   "fullRefreshedAt": "2026-12-06T14:37:14.583676+00:00",
   "items": [
+    {
+      "id": "TD2CgwTbpzg",
+      "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット そして10年後　※ネタバレ注意 ＃１2【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-07T11:30:00Z",
+      "scheduledStartTime": "2026-12-07T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/TD2CgwTbpzg/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/TD2CgwTbpzg/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=TD2CgwTbpzg",
+      "isShort": false
+    },
     {
       "id": "tDyWvehgaic",
       "title": "【ASMR/黒3dio】信徒の全てを全肯定する神様♡身も心もリラックス🎶シャンプー/オイル/囁き/睡眠導入【はすてぃあ】",
@@ -9,8 +21,8 @@
       "scheduledStartTime": "2026-12-06T14:59:00Z",
       "thumbnail": "https://i.ytimg.com/vi/tDyWvehgaic/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/tDyWvehgaic/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=tDyWvehgaic",
       "actualStartTime": "2026-12-06T15:09:30Z",
       "isShort": false
