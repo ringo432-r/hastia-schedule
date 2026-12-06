@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:37:15.126152+00:00",
+  "updatedAt": "2026-12-06T20:07:16.753587+00:00",
   "fullRefreshedAt": "2026-12-06T14:37:14.583676+00:00",
   "items": [
     {
@@ -27,19 +27,6 @@
       "isShort": false
     },
     {
-      "id": "tDyWvehgaic",
-      "title": "【ASMR/黒3dio】信徒の全てを全肯定する神様♡身も心もリラックス🎶シャンプー/オイル/囁き/睡眠導入【はすてぃあ】",
-      "publishedAt": "2026-12-06T15:09:30Z",
-      "scheduledStartTime": "2026-12-06T14:59:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/tDyWvehgaic/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/tDyWvehgaic/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=tDyWvehgaic",
-      "actualStartTime": "2026-12-06T15:09:30Z",
-      "isShort": false
-    },
-    {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！",
       "publishedAt": "2027-02-27T05:20:00Z",
@@ -61,6 +48,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "tDyWvehgaic",
+      "title": "【ASMR/黒3dio】信徒の全てを全肯定する神様♡身も心もリラックス🎶シャンプー/オイル/囁き/睡眠導入【はすてぃあ】",
+      "publishedAt": "2026-12-06T15:09:30Z",
+      "scheduledStartTime": "2026-12-06T14:59:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/tDyWvehgaic/mqdefault.jpg?v=6b12d7c5",
+      "thumbnailHigh": "https://i.ytimg.com/vi/tDyWvehgaic/hqdefault.jpg?v=6b12d7c5",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=tDyWvehgaic",
+      "actualStartTime": "2026-12-06T15:09:30Z",
       "isShort": false
     },
     {
