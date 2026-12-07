@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-07T21:07:15.729308+00:00",
+  "updatedAt": "2026-12-07T21:37:15.551406+00:00",
   "fullRefreshedAt": "2026-12-07T10:37:15.517033+00:00",
   "items": [
-    {
-      "id": "TD2CgwTbpzg",
-      "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット DAIMA part1　※ネタバレ注意 ＃１3【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-07T11:33:51Z",
-      "scheduledStartTime": "2026-12-07T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/TD2CgwTbpzg/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/TD2CgwTbpzg/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=TD2CgwTbpzg",
-      "actualStartTime": "2026-12-07T11:33:51Z",
-      "isShort": false
-    },
     {
       "id": "p73kjiXErqQ",
       "title": "【 気のせいすぎるＲＰＧ 】とっても人気な気がする…おもしろい気がする…【 はすてぃあ / 新人Vtuber 】",
@@ -49,6 +36,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "TD2CgwTbpzg",
+      "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット DAIMA part1　※ネタバレ注意 ＃１3【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-07T11:33:51Z",
+      "scheduledStartTime": "2026-12-07T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/TD2CgwTbpzg/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/TD2CgwTbpzg/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=TD2CgwTbpzg",
+      "actualStartTime": "2026-12-07T11:33:51Z",
       "isShort": false
     },
     {
