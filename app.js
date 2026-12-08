@@ -154,6 +154,16 @@ function safeColor(c, fallback = 'inherit') {
   return fallback;
 }
 
+// 「1日分」の記念日（fullDay）の列・マスを塗る、淡い色（記念日の色を薄くしたもの。札は元の濃い色のまま）
+const FULLDAY_ALPHA = 0.3;
+function fullDayFill(color) {
+  const s = safeColor(color, '');
+  if (!s) return 'transparent';
+  const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(s);
+  if (m) return `rgba(${parseInt(m[1], 16)},${parseInt(m[2], 16)},${parseInt(m[3], 16)},${FULLDAY_ALPHA})`;
+  return `color-mix(in srgb, ${s} ${Math.round(FULLDAY_ALPHA * 100)}%, transparent)`;
+}
+
 // リンクに使う URL は https:// で始まるものだけ許可する（javascript: などを防ぐ）
 function safeUrl(u, fallback = '#') {
   const s = String(u ?? '').trim();
@@ -561,7 +571,7 @@ function renderTimetable() {
       // 「1日分」の記念日（fullDay）がある日は、その日の列を上から下まで記念日の色で塗る
       const fullDay = (weekAnns[dateKey(day)] || []).find(a => a.fullDay);
       const fdCls = fullDay ? ' ann-fullday-col' : '';
-      const fdStyle = fullDay ? ` style="background:${safeColor(fullDay.color, 'transparent')};"` : '';
+      const fdStyle = fullDay ? ` style="background:${fullDayFill(fullDay.color)};"` : '';
       html += `<td class="${(isToday ? 'today-col' : '') + fdCls}"${fdStyle}>`;
       const list = slots[`${di}-${hour}`];
       if (list) {
@@ -711,7 +721,7 @@ function renderCalendar() {
       // 「1日分」の記念日（fullDay）がある日は、その日のマス全体を記念日の色で塗る
       const fullDay = isOther ? null : monthAnns.find(a => a.day === date && a.fullDay);
       const cls = [isOther ? 'other-month' : '', isToday ? 'today-cell' : '', fullDay ? 'ann-fullday-cell' : ''].filter(Boolean).join(' ');
-      const fdStyle = fullDay ? ` style="background:${safeColor(fullDay.color, 'transparent')};"` : '';
+      const fdStyle = fullDay ? ` style="background:${fullDayFill(fullDay.color)};"` : '';
 
       html += `<td class="${cls}"${fdStyle}>`;
       if (!isOther) {
