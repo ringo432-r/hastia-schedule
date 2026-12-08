@@ -294,7 +294,7 @@ function getAnniversariesForMonth(jstYear, jstMonth) {
     // 毎年繰り返し（誕生日など）
     if (ann.yearly) {
       if (ann.month === jstMonth + 1) {
-        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor });
+        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
       }
     }
     // 毎月繰り返し（デビューnか月記念日）
@@ -306,14 +306,14 @@ function getAnniversariesForMonth(jstYear, jstMonth) {
         const months = (jstYear - ann.baseYear) * 12 + (jstMonth - (ann.baseMonth - 1));
         if (months > 0) {
           const label = ann.label.replace('{n}', months);
-          result.push({ day: ann.baseDay, label, color: ann.color, textColor: ann.textColor });
+          result.push({ day: ann.baseDay, label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
         }
       }
     }
     // 単発記念日
     else {
       if (ann.year === jstYear && ann.month === jstMonth + 1) {
-        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor });
+        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
       }
     }
   }
@@ -558,7 +558,11 @@ function renderTimetable() {
 
     days.forEach((day, di) => {
       const isToday = day.getTime() === today.getTime();
-      html += `<td class="${isToday ? 'today-col' : ''}">`;
+      // 「1日分」の記念日（fullDay）がある日は、その日の列を上から下まで記念日の色で塗る
+      const fullDay = (weekAnns[dateKey(day)] || []).find(a => a.fullDay);
+      const fdCls = fullDay ? ' ann-fullday-col' : '';
+      const fdStyle = fullDay ? ` style="background:${safeColor(fullDay.color, 'transparent')};"` : '';
+      html += `<td class="${(isToday ? 'today-col' : '') + fdCls}"${fdStyle}>`;
       const list = slots[`${di}-${hour}`];
       if (list) {
         // 同じ時間帯に複数ある場合も重ならないよう、縦に並べる
@@ -704,9 +708,12 @@ function renderCalendar() {
     for (let col = 0; col < 7; col++, date++) {
       const isOther = date < 1 || date > lastDate;
       const isToday = !isOther && Date.UTC(calYear, calMonth, date) === today.getTime();
-      const cls = [isOther ? 'other-month' : '', isToday ? 'today-cell' : ''].filter(Boolean).join(' ');
+      // 「1日分」の記念日（fullDay）がある日は、その日のマス全体を記念日の色で塗る
+      const fullDay = isOther ? null : monthAnns.find(a => a.day === date && a.fullDay);
+      const cls = [isOther ? 'other-month' : '', isToday ? 'today-cell' : '', fullDay ? 'ann-fullday-cell' : ''].filter(Boolean).join(' ');
+      const fdStyle = fullDay ? ` style="background:${safeColor(fullDay.color, 'transparent')};"` : '';
 
-      html += `<td class="${cls}">`;
+      html += `<td class="${cls}"${fdStyle}>`;
       if (!isOther) {
         // 祝日・振替休日は日曜日と同じ赤（土曜と重なる祝日も赤）
         const isHol = isJpHoliday(new Date(Date.UTC(calYear, calMonth, date)));

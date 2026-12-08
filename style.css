@@ -918,6 +918,14 @@ body {
   letter-spacing: 0.02em;
 }
 
+/* 「1日分」の記念日（anniversaries.json の fullDay）：週間はその日の列を、月間はその日のマス全体を、記念日の色で塗る。
+   色は app.js が style 属性で指定する。予定のカードは、その上に重なって表示される */
+.timetable td.ann-fullday-col {
+  border-top-color: rgba(255,255,255,0.18);
+  border-bottom-color: rgba(255,255,255,0.18);
+}
+.calendar-table td.ann-fullday-cell .cal-day-num { color: #fff; }
+
 /* ===== プロフィール ===== */
 .profile-wrap {
   background: var(--color-panel);
