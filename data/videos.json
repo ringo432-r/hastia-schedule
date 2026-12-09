@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:07:23.712819+00:00",
+  "updatedAt": "2026-12-09T23:37:14.844008+00:00",
   "fullRefreshedAt": "2026-12-09T23:07:23.348070+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=kYVDZu6qYpw",
-      "isShort": false
-    },
-    {
-      "id": "1hN-qRmr0M4",
-      "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット DAIMA part2　※ネタバレ注意 ＃１4【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-09T11:38:56Z",
-      "scheduledStartTime": "2026-12-09T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/1hN-qRmr0M4/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/1hN-qRmr0M4/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=1hN-qRmr0M4",
-      "actualStartTime": "2026-12-09T11:38:56Z",
       "isShort": false
     },
     {
@@ -49,6 +36,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "1hN-qRmr0M4",
+      "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット DAIMA part2　※ネタバレ注意 ＃１4【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-09T11:38:56Z",
+      "scheduledStartTime": "2026-12-09T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/1hN-qRmr0M4/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/1hN-qRmr0M4/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=1hN-qRmr0M4",
+      "actualStartTime": "2026-12-09T11:38:56Z",
       "isShort": false
     },
     {
