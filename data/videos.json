@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-09T11:37:19.405287+00:00",
+  "updatedAt": "2026-12-09T11:42:13.466927+00:00",
   "fullRefreshedAt": "2026-12-09T03:07:19.553823+00:00",
   "items": [
     {
       "id": "1hN-qRmr0M4",
       "title": "【ドラゴンボールZ KAKAROT】ミリしらが行くっ✊ ドラゴンボールZ カカロット DAIMA part2　※ネタバレ注意 ＃１4【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-09T11:30:00Z",
+      "publishedAt": "2026-12-09T11:38:56Z",
       "scheduledStartTime": "2026-12-09T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/1hN-qRmr0M4/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/1hN-qRmr0M4/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=1hN-qRmr0M4",
+      "actualStartTime": "2026-12-09T11:38:56Z",
       "isShort": false
     },
     {
