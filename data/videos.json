@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-11T20:07:13.903195+00:00",
+  "updatedAt": "2026-12-11T20:37:14.458269+00:00",
   "fullRefreshedAt": "2026-12-11T15:37:19.100370+00:00",
   "items": [
+    {
+      "id": "vt8Iq5BUp0U",
+      "title": "【ASMR/黒3dio】信徒の全てを全肯定する神様♡身も心もリラックス🎶シャンプー/オイル/囁き/睡眠導入【はすてぃあ】",
+      "publishedAt": "2026-12-13T11:30:00Z",
+      "scheduledStartTime": "2026-12-13T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/vt8Iq5BUp0U/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/vt8Iq5BUp0U/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=vt8Iq5BUp0U",
+      "isShort": false
+    },
     {
       "id": "_mrBYm66ZWM",
       "title": "【 超魔界村＆1万人耐久】シリーズ完全初見！チャンネル登録1万人と1面クリア耐久しますｯ【 はすてぃあ / 新人Vtuber 】",
@@ -9,8 +21,8 @@
       "scheduledStartTime": "2026-12-11T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/_mrBYm66ZWM/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/_mrBYm66ZWM/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=_mrBYm66ZWM",
       "actualStartTime": "2026-12-11T11:45:12Z",
       "isShort": false
