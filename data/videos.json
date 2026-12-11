@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-11T11:37:14.188769+00:00",
+  "updatedAt": "2026-12-11T12:07:14.747857+00:00",
   "fullRefreshedAt": "2026-12-10T19:37:15.946559+00:00",
   "items": [
     {
       "id": "_mrBYm66ZWM",
       "title": "【 超魔界村＆1万人耐久】シリーズ完全初見！チャンネル登録1万人と1面クリア耐久しますｯ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-11T11:30:00Z",
+      "publishedAt": "2026-12-11T11:45:12Z",
       "scheduledStartTime": "2026-12-11T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/_mrBYm66ZWM/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/_mrBYm66ZWM/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=_mrBYm66ZWM",
+      "actualStartTime": "2026-12-11T11:45:12Z",
       "isShort": false
     },
     {
