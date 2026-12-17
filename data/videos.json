@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T09:37:18.009840+00:00",
+  "updatedAt": "2026-12-17T10:07:20.539482+00:00",
   "fullRefreshedAt": "2026-12-16T17:37:14.316056+00:00",
   "items": [
+    {
+      "id": "3ZemocHj1rw",
+      "title": "【 R.E.P.O. 】告知をかけてらびぃちゃんとホラーゲームを攻略しちゃいます…ｯ #らびてぃあ【 愛世らびぃ / はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "scheduledStartTime": "2026-12-18T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/3ZemocHj1rw/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/3ZemocHj1rw/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
+      "isShort": false
+    },
+    {
+      "id": "kYVDZu6qYpw",
+      "title": "おまたせしましたっ近況報告などなども。。。お話しましょう♡【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-17T11:30:00Z",
+      "scheduledStartTime": "2026-12-17T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/kYVDZu6qYpw/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/kYVDZu6qYpw/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=kYVDZu6qYpw",
+      "isShort": false
+    },
     {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！",
