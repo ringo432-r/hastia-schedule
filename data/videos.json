@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:37:15.600035+00:00",
+  "updatedAt": "2026-12-17T15:07:15.672647+00:00",
   "fullRefreshedAt": "2026-12-17T13:37:14.409303+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
-      "isShort": false
-    },
-    {
-      "id": "kYVDZu6qYpw",
-      "title": "おまたせしましたっ近況報告などなども。。。お話しましょう♡【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-17T11:40:58Z",
-      "scheduledStartTime": "2026-12-17T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/kYVDZu6qYpw/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/kYVDZu6qYpw/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=kYVDZu6qYpw",
-      "actualStartTime": "2026-12-17T11:40:58Z",
       "isShort": false
     },
     {
@@ -49,6 +36,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "kYVDZu6qYpw",
+      "title": "おまたせしましたっ近況報告などなども。。。お話しましょう♡【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-17T11:40:58Z",
+      "scheduledStartTime": "2026-12-17T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/kYVDZu6qYpw/mqdefault.jpg?v=6b23af6f",
+      "thumbnailHigh": "https://i.ytimg.com/vi/kYVDZu6qYpw/hqdefault.jpg?v=6b23af6f",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=kYVDZu6qYpw",
+      "actualStartTime": "2026-12-17T11:40:58Z",
       "isShort": false
     },
     {
