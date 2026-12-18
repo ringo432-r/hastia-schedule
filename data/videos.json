@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:07:20.615765+00:00",
+  "updatedAt": "2026-12-18T21:37:19.118725+00:00",
   "fullRefreshedAt": "2026-12-18T09:37:18.928312+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=Dk39oZtkjio",
-      "isShort": false
-    },
-    {
-      "id": "3ZemocHj1rw",
-      "title": "【 R.E.P.O. 】告知をかけてらびぃちゃんとホラーゲームを攻略しちゃいます…ｯ #らびてぃあ【 愛世らびぃ / はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-18T11:31:32Z",
-      "scheduledStartTime": "2026-12-18T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/3ZemocHj1rw/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/3ZemocHj1rw/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
-      "actualStartTime": "2026-12-18T11:31:32Z",
       "isShort": false
     },
     {
@@ -61,6 +48,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "3ZemocHj1rw",
+      "title": "【 R.E.P.O. 】告知をかけてらびぃちゃんとホラーゲームを攻略しちゃいます…ｯ #らびてぃあ【 愛世らびぃ / はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-18T11:31:32Z",
+      "scheduledStartTime": "2026-12-18T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/3ZemocHj1rw/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/3ZemocHj1rw/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
+      "actualStartTime": "2026-12-18T11:31:32Z",
       "isShort": false
     },
     {
