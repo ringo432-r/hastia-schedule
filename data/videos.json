@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-18T11:07:19.610291+00:00",
+  "updatedAt": "2026-12-18T11:37:19.053517+00:00",
   "fullRefreshedAt": "2026-12-18T09:37:18.928312+00:00",
   "items": [
     {
       "id": "3ZemocHj1rw",
       "title": "【 R.E.P.O. 】告知をかけてらびぃちゃんとホラーゲームを攻略しちゃいます…ｯ #らびてぃあ【 愛世らびぃ / はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-18T11:30:00Z",
+      "publishedAt": "2026-12-18T11:31:32Z",
       "scheduledStartTime": "2026-12-18T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/3ZemocHj1rw/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/3ZemocHj1rw/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
+      "actualStartTime": "2026-12-18T11:31:32Z",
       "isShort": false
     },
     {
