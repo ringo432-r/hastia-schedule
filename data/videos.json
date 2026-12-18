@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-18T14:07:31.162370+00:00",
+  "updatedAt": "2026-12-18T14:37:19.427569+00:00",
   "fullRefreshedAt": "2026-12-18T09:37:18.928312+00:00",
   "items": [
+    {
+      "id": "Dk39oZtkjio",
+      "title": "Vふれ会場【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-19T11:30:00Z",
+      "scheduledStartTime": "2026-12-19T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Dk39oZtkjio/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/Dk39oZtkjio/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=Dk39oZtkjio",
+      "isShort": false
+    },
     {
       "id": "3ZemocHj1rw",
       "title": "【 R.E.P.O. 】告知をかけてらびぃちゃんとホラーゲームを攻略しちゃいます…ｯ #らびてぃあ【 愛世らびぃ / はすてぃあ / 新人Vtuber 】",
@@ -9,8 +21,8 @@
       "scheduledStartTime": "2026-12-18T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/3ZemocHj1rw/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/3ZemocHj1rw/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=3ZemocHj1rw",
       "actualStartTime": "2026-12-18T11:31:32Z",
       "isShort": false
