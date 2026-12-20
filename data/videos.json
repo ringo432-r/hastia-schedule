@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:37:18.764935+00:00",
+  "updatedAt": "2026-12-20T15:07:19.331024+00:00",
   "fullRefreshedAt": "2026-12-20T02:07:18.610444+00:00",
   "items": [
     {
@@ -17,13 +17,14 @@
     {
       "id": "vt8Iq5BUp0U",
       "title": "【ASMR/黒3dio】信徒の全てを蕩けさせます♡身も心もリラックス🎶オイル/囁き/睡眠導入【はすてぃあ】",
-      "publishedAt": "2026-12-20T14:59:00Z",
+      "publishedAt": "2026-12-20T15:04:56Z",
       "scheduledStartTime": "2026-12-20T14:59:00Z",
       "thumbnail": "https://i.ytimg.com/vi/vt8Iq5BUp0U/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/vt8Iq5BUp0U/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=vt8Iq5BUp0U",
+      "actualStartTime": "2026-12-20T15:04:56Z",
       "isShort": false
     },
     {
