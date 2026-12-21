@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T13:07:18.250439+00:00",
+  "updatedAt": "2026-12-21T13:37:31.111184+00:00",
   "fullRefreshedAt": "2026-12-20T22:37:18.284493+00:00",
   "items": [
     {
       "id": "yUNC8RJt80s",
-      "title": "【 かまいたちの夜  特別篇 PS版】完全初見！ずっと気になってたかまいたちのよるにをプレイしますっ【 はすてぃあ / 新人Vtuber 】",
+      "title": "【 かまいたちの夜 特別篇 】完全初見！PS実機プレイ！ずっと気になってたかまいたちの夜をプレイしますっ【 はすてぃあ / 新人Vtuber 】",
       "publishedAt": "2026-12-23T11:30:00Z",
       "scheduledStartTime": "2026-12-23T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/yUNC8RJt80s/mqdefault.jpg",
@@ -37,6 +37,18 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=-P4gZh9_ZPI",
+      "isShort": false
+    },
+    {
+      "id": "iEQ6w2uy9zs",
+      "title": "ルームフレグランスがでましたっ(～12/26)",
+      "publishedAt": "2027-04-27T17:55:00Z",
+      "scheduledStartTime": "2027-04-27T17:55:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/iEQ6w2uy9zs/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/iEQ6w2uy9zs/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=iEQ6w2uy9zs",
       "isShort": false
     },
     {
