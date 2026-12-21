@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:07:23.215944+00:00",
+  "updatedAt": "2026-12-21T15:37:19.922928+00:00",
   "fullRefreshedAt": "2026-12-20T22:37:18.284493+00:00",
   "items": [
     {
@@ -12,19 +12,6 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=yUNC8RJt80s",
-      "isShort": false
-    },
-    {
-      "id": "Dk39oZtkjio",
-      "title": "あなたのお部屋を癒しの香りでいっぱいにしたいっ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-21T11:36:17Z",
-      "scheduledStartTime": "2026-12-21T11:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dk39oZtkjio/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/Dk39oZtkjio/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=Dk39oZtkjio",
-      "actualStartTime": "2026-12-21T11:36:17Z",
       "isShort": false
     },
     {
@@ -61,6 +48,19 @@
       "liveBroadcastContent": "upcoming",
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
+      "isShort": false
+    },
+    {
+      "id": "Dk39oZtkjio",
+      "title": "あなたのお部屋を癒しの香りでいっぱいにしたいっ【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-21T11:36:17Z",
+      "scheduledStartTime": "2026-12-21T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Dk39oZtkjio/mqdefault.jpg?v=6b255032",
+      "thumbnailHigh": "https://i.ytimg.com/vi/Dk39oZtkjio/hqdefault.jpg?v=6b255032",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=Dk39oZtkjio",
+      "actualStartTime": "2026-12-21T11:36:17Z",
       "isShort": false
     },
     {
