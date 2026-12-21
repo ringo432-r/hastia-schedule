@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-21T11:07:18.437020+00:00",
+  "updatedAt": "2026-12-21T11:37:26.341408+00:00",
   "fullRefreshedAt": "2026-12-20T22:37:18.284493+00:00",
   "items": [
     {
       "id": "Dk39oZtkjio",
       "title": "あなたのお部屋を癒しの香りでいっぱいにしたいっ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-21T11:30:00Z",
+      "publishedAt": "2026-12-21T11:36:17Z",
       "scheduledStartTime": "2026-12-21T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Dk39oZtkjio/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/Dk39oZtkjio/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=Dk39oZtkjio",
+      "actualStartTime": "2026-12-21T11:36:17Z",
       "isShort": false
     },
     {
