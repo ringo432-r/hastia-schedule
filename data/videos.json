@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T15:37:37.484094+00:00",
+  "updatedAt": "2026-12-23T16:07:33.069662+00:00",
   "fullRefreshedAt": "2026-12-23T11:07:20.724555+00:00",
   "items": [
+    {
+      "id": "jfM7nefcLf8",
+      "title": "【 かまいたちの夜 特別篇 】完全初見！PS実機プレイ！ずっと気になってたかまいたちの夜をプレイしますっ #０２【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-24T11:30:00Z",
+      "scheduledStartTime": "2026-12-24T11:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/jfM7nefcLf8/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/jfM7nefcLf8/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=jfM7nefcLf8",
+      "isShort": false
+    },
     {
       "id": "yUNC8RJt80s",
       "title": "【 かまいたちの夜 特別篇 】完全初見！PS実機プレイ！ずっと気になってたかまいたちの夜をプレイしますっ【 はすてぃあ / 新人Vtuber 】",
@@ -9,8 +21,8 @@
       "scheduledStartTime": "2026-12-23T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/yUNC8RJt80s/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/yUNC8RJt80s/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=yUNC8RJt80s",
       "actualStartTime": "2026-12-23T11:32:58Z",
       "isShort": false
