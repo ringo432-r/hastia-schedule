@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-25T11:07:17.557514+00:00",
+  "updatedAt": "2026-12-25T11:37:28.597782+00:00",
   "fullRefreshedAt": "2026-12-25T04:07:18.083307+00:00",
   "items": [
     {
       "id": "7wR0cwX_Lak",
       "title": "【 カメラあり 】クリスマスなのでロールケーキを作って一緒にたべよう🥰お料理配信っ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-25T11:30:00Z",
+      "publishedAt": "2026-12-25T11:31:36Z",
       "scheduledStartTime": "2026-12-25T11:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/7wR0cwX_Lak/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/7wR0cwX_Lak/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=7wR0cwX_Lak",
+      "actualStartTime": "2026-12-25T11:31:36Z",
       "isShort": false
     },
     {
