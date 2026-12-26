@@ -918,6 +918,11 @@ body {
   letter-spacing: 0.02em;
 }
 
+/* 記念日の札の補足（時間・場所）とリンク */
+.ann-badge .ann-detail { display: block; font-size: 0.85em; font-weight: 600; opacity: 0.95; }
+a.ann-badge.ann-link { text-decoration: none; cursor: pointer; }
+a.ann-badge.ann-link:hover, a.ann-badge.ann-link:focus-visible { filter: brightness(1.1); text-decoration: underline; }
+
 /* 「1日分」の記念日（anniversaries.json の fullDay）：週間はその日の列を、月間はその日のマス全体を、
    記念日の色を薄くした色で塗る（色は app.js の fullDayFill が style 属性で指定。濃さは FULLDAY_ALPHA）。
    予定のカードと記念日の札（濃い色のまま）は、その上に重なって表示される */

@@ -304,7 +304,7 @@ function getAnniversariesForMonth(jstYear, jstMonth) {
     // 毎年繰り返し（誕生日など）
     if (ann.yearly) {
       if (ann.month === jstMonth + 1) {
-        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
+        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay, url: ann.url, detail: ann.detail });
       }
     }
     // 毎月繰り返し（デビューnか月記念日）
@@ -316,14 +316,14 @@ function getAnniversariesForMonth(jstYear, jstMonth) {
         const months = (jstYear - ann.baseYear) * 12 + (jstMonth - (ann.baseMonth - 1));
         if (months > 0) {
           const label = ann.label.replace('{n}', months);
-          result.push({ day: ann.baseDay, label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
+          result.push({ day: ann.baseDay, label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay, url: ann.url, detail: ann.detail });
         }
       }
     }
     // 単発記念日
     else {
       if (ann.year === jstYear && ann.month === jstMonth + 1) {
-        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay });
+        result.push({ day: ann.day, label: ann.label, color: ann.color, textColor: ann.textColor, fullDay: !!ann.fullDay, url: ann.url, detail: ann.detail });
       }
     }
   }
@@ -344,8 +344,16 @@ function getAnniversariesForWeek(days) {
 }
 
 // 記念日バッジのHTML
+// url（https のみ）があればリンクにする。detail（時間・場所など）があれば題名の下に小さく表示する
 function annBadgeHtml(ann) {
-  return `<div class="ann-badge" style="background:${safeColor(ann.color, 'transparent')};color:${safeColor(ann.textColor)};">${escapeHtml(ann.label)}</div>`;
+  const style = `background:${safeColor(ann.color, 'transparent')};color:${safeColor(ann.textColor)};`;
+  const detail = ann.detail ? `<span class="ann-detail">${escapeHtml(ann.detail)}</span>` : '';
+  const inner = `${escapeHtml(ann.label)}${detail}`;
+  const url = safeUrl(ann.url, '');
+  if (url) {
+    return `<a class="ann-badge ann-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" style="${style}">${inner}</a>`;
+  }
+  return `<div class="ann-badge" style="${style}">${inner}</div>`;
 }
 
 // ===== メンバーシップ限定配信（data/members.json）=====
