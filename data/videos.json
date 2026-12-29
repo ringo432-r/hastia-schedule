@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:37:21.419050+00:00",
+  "updatedAt": "2026-12-29T15:07:19.502390+00:00",
   "fullRefreshedAt": "2026-12-29T09:07:28.120372+00:00",
   "items": [
     {
@@ -17,13 +17,14 @@
     {
       "id": "-uEUC2530OY",
       "title": "【ASMR/黒3dio】2026年最後♡しっかり癒しちゃいます🎶オイル/囁き/睡眠導入【はすてぃあ】",
-      "publishedAt": "2026-12-29T14:59:00Z",
+      "publishedAt": "2026-12-29T15:01:13Z",
       "scheduledStartTime": "2026-12-29T14:59:00Z",
       "thumbnail": "https://i.ytimg.com/vi/-uEUC2530OY/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/-uEUC2530OY/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=-uEUC2530OY",
+      "actualStartTime": "2026-12-29T15:01:13Z",
       "isShort": false
     },
     {
