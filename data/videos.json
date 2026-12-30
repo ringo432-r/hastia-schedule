@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:37:18.842378+00:00",
+  "updatedAt": "2026-12-30T10:07:20.021509+00:00",
   "fullRefreshedAt": "2026-12-30T05:37:28.004144+00:00",
   "items": [
     {
@@ -41,14 +41,15 @@
     {
       "id": "OHQj4sjxbX0",
       "title": "【 歌ってみた 】デビルじゃないもん【 はすてぃあ × 愛世らびぃ 】",
-      "publishedAt": "2026-12-30T10:00:00Z",
+      "publishedAt": "2026-12-30T10:00:08Z",
       "scheduledStartTime": "2026-12-30T10:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/OHQj4sjxbX0/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/OHQj4sjxbX0/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=OHQj4sjxbX0",
-      "isShort": false
+      "isShort": false,
+      "actualStartTime": "2026-12-30T10:00:08Z"
     },
     {
       "id": "l_SrqurrSsg",
