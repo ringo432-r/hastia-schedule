@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T08:37:17.824251+00:00",
+  "updatedAt": "2026-12-30T09:07:21.182885+00:00",
   "fullRefreshedAt": "2026-12-30T05:37:28.004144+00:00",
   "items": [
+    {
+      "id": "RoAsjTWVHy0",
+      "title": "【 BLEACH Rebirth of Souls 】完全初見✊うろ覚えでブリーチを遊びつくしますｯ  尸魂界篇　※ネタバレ注意 ＃２【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-31T03:00:00Z",
+      "scheduledStartTime": "2026-12-31T03:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/RoAsjTWVHy0/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/RoAsjTWVHy0/hqdefault.jpg",
+      "liveBroadcastContent": "upcoming",
+      "category": "upcoming",
+      "url": "https://www.youtube.com/watch?v=RoAsjTWVHy0",
+      "isShort": false
+    },
     {
       "id": "-P4gZh9_ZPI",
       "title": "DLsiteにて音声作品発売中！",
@@ -33,8 +45,8 @@
       "scheduledStartTime": "2026-12-30T03:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/l_SrqurrSsg/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/l_SrqurrSsg/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=l_SrqurrSsg",
       "actualStartTime": "2026-12-30T03:19:14Z",
       "isShort": false
