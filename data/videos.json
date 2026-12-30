@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:07:35.733162+00:00",
+  "updatedAt": "2026-12-30T12:37:22.248123+00:00",
   "fullRefreshedAt": "2026-12-30T05:37:28.004144+00:00",
   "items": [
     {
@@ -39,6 +39,19 @@
       "isShort": false
     },
     {
+      "id": "l_SrqurrSsg",
+      "title": "【 BLEACH Rebirth of Souls 】完全初見✊うろ覚えでブリーチを遊びつくしますｯ  死神代行篇　※ネタバレ注意 ＃１【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2026-12-30T03:19:14Z",
+      "scheduledStartTime": "2026-12-30T03:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/l_SrqurrSsg/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/l_SrqurrSsg/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=l_SrqurrSsg",
+      "actualStartTime": "2026-12-30T03:19:14Z",
+      "isShort": false
+    },
+    {
       "id": "OHQj4sjxbX0",
       "title": "【 歌ってみた 】デビルじゃないもん #らびてぃあ【 はすてぃあ × 愛世らびぃ 】",
       "publishedAt": "2026-12-30T10:00:08Z",
@@ -49,19 +62,6 @@
       "category": "archive",
       "url": "https://www.youtube.com/watch?v=OHQj4sjxbX0",
       "actualStartTime": "2026-12-30T10:00:08Z",
-      "isShort": false
-    },
-    {
-      "id": "l_SrqurrSsg",
-      "title": "【 BLEACH Rebirth of Souls 】完全初見✊うろ覚えでブリーチを遊びつくしますｯ  死神代行篇　※ネタバレ注意 ＃１【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2026-12-30T03:19:14Z",
-      "scheduledStartTime": "2026-12-30T03:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/l_SrqurrSsg/mqdefault.jpg?v=6b32728e",
-      "thumbnailHigh": "https://i.ytimg.com/vi/l_SrqurrSsg/hqdefault.jpg?v=6b32728e",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=l_SrqurrSsg",
-      "actualStartTime": "2026-12-30T03:19:14Z",
       "isShort": false
     },
     {
