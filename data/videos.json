@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:37:15.918202+00:00",
+  "updatedAt": "2027-01-01T15:07:15.806694+00:00",
   "fullRefreshedAt": "2026-12-31T22:37:13.756950+00:00",
   "items": [
     {
@@ -45,8 +45,8 @@
       "scheduledStartTime": "2027-01-01T12:30:00Z",
       "thumbnail": "https://i.ytimg.com/vi/WLmhH2g0oEM/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/WLmhH2g0oEM/hqdefault.jpg",
-      "liveBroadcastContent": "live",
-      "category": "live",
+      "liveBroadcastContent": "none",
+      "category": "archive",
       "url": "https://www.youtube.com/watch?v=WLmhH2g0oEM",
       "isShort": false,
       "actualStartTime": "2027-01-01T12:45:09Z"
