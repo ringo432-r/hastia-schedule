@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:37:35.971040+00:00",
+  "updatedAt": "2027-01-01T03:07:13.967293+00:00",
   "fullRefreshedAt": "2026-12-31T22:37:13.756950+00:00",
   "items": [
     {
@@ -17,13 +17,14 @@
     {
       "id": "NvVVIQV7_1c",
       "title": "【 参加型企画 】 あなた専用のおみくじをその場で描きます！神のお告げがありがたい降ってくる2027 はすみくじ【  はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2027-01-01T03:00:00Z",
+      "publishedAt": "2027-01-01T03:05:57Z",
       "scheduledStartTime": "2027-01-01T03:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/NvVVIQV7_1c/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/NvVVIQV7_1c/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=NvVVIQV7_1c",
+      "actualStartTime": "2027-01-01T03:05:57Z",
       "isShort": false
     },
     {
