@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:07:15.806694+00:00",
+  "updatedAt": "2027-01-01T15:37:14.537993+00:00",
   "fullRefreshedAt": "2026-12-31T22:37:13.756950+00:00",
   "items": [
     {
@@ -37,19 +37,6 @@
       "category": "upcoming",
       "url": "https://www.youtube.com/watch?v=u23sPngSFmw",
       "isShort": false
-    },
-    {
-      "id": "WLmhH2g0oEM",
-      "title": "【歌枠】終了後メン限！ライブに出るので歌を練習しますっ【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2027-01-01T12:45:09Z",
-      "scheduledStartTime": "2027-01-01T12:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/WLmhH2g0oEM/mqdefault.jpg",
-      "thumbnailHigh": "https://i.ytimg.com/vi/WLmhH2g0oEM/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "category": "archive",
-      "url": "https://www.youtube.com/watch?v=WLmhH2g0oEM",
-      "isShort": false,
-      "actualStartTime": "2027-01-01T12:45:09Z"
     },
     {
       "id": "NvVVIQV7_1c",
@@ -1532,6 +1519,19 @@
       "url": "https://www.youtube.com/watch?v=jajJm7WrG3w",
       "actualStartTime": "",
       "isShort": true
+    },
+    {
+      "id": "WLmhH2g0oEM",
+      "title": "【歌枠】終了後メン限！ライブに出るので歌を練習しますっ【 はすてぃあ / 新人Vtuber 】",
+      "publishedAt": "2027-01-01T12:45:09Z",
+      "scheduledStartTime": "2027-01-01T12:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/WLmhH2g0oEM/mqdefault.jpg",
+      "thumbnailHigh": "https://i.ytimg.com/vi/WLmhH2g0oEM/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "category": "archive",
+      "url": "https://www.youtube.com/watch?v=WLmhH2g0oEM",
+      "isShort": false,
+      "actualStartTime": "2027-01-01T12:45:09Z"
     }
   ]
 }
