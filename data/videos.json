@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2027-01-02T02:37:16.023024+00:00",
+  "updatedAt": "2027-01-02T03:07:19.426056+00:00",
   "fullRefreshedAt": "2027-01-01T18:37:13.793222+00:00",
   "items": [
     {
       "id": "23Wb-2f2kqg",
       "title": "【 BLEACH Rebirth of Souls 】完全初見✊うろ覚えでブリーチを遊びつくしますｯ  仮面の軍勢篇 虚圏　※ネタバレ注意 ＃３【 はすてぃあ / 新人Vtuber 】",
-      "publishedAt": "2027-01-02T03:00:00Z",
+      "publishedAt": "2027-01-02T03:04:29Z",
       "scheduledStartTime": "2027-01-02T03:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/23Wb-2f2kqg/mqdefault.jpg",
       "thumbnailHigh": "https://i.ytimg.com/vi/23Wb-2f2kqg/hqdefault.jpg",
-      "liveBroadcastContent": "upcoming",
-      "category": "upcoming",
+      "liveBroadcastContent": "live",
+      "category": "live",
       "url": "https://www.youtube.com/watch?v=23Wb-2f2kqg",
+      "actualStartTime": "2027-01-02T03:04:29Z",
       "isShort": false
     },
     {
